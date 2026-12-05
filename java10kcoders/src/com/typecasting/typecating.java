@@ -12,7 +12,10 @@ public class typecating {
 		float intrest = 7.5f;
 		float gst = 30.7847568f;
 		
-		double total = (double) intrest + gst;
+		int total = (int) (intrest + gst);
 		System.out.println(total);
+		
+		
+		
 	}
 }
